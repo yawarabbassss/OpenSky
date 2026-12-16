@@ -164,7 +164,7 @@ Yes, over MCP: `claude mcp add opensky -- opensky mcp`.
 
 ## Developer
 
-OpenSky is developed by **[Yawar Abbas](https://yawarabbas.co)**, web developer and SEO, GEO and AEO specialist.
+OpenSky is developed by **[Yawar Abbas](https://yawarabbas.co)**, web/app developer and SEO, GEO and AEO specialist.
 
 [Website](https://yawarabbas.co) · [GitHub](https://github.com/yawarabbassss) · [LinkedIn](https://linkedin.com/in/yawar-abbass) · [Instagram](https://instagram.com/yawarabbassss) · [Facebook](https://facebook.com/yawarabbassss) · [TikTok](https://tiktok.com/@yawarabbassss)
 
