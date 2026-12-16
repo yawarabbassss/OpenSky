@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 256" role="img" aria-label="OpenSky">
+    <rect width="256" height="256" rx="58" fill="#0F3D2E"/>
+  <path d="M112.4 74.5 A62 62 0 1 0 181.5 143.6" fill="none" stroke="#1DBF73" stroke-width="20" stroke-linecap="round"/>
+  <path d="M208 48 L132 80 L161 95 L176 124 Z" fill="#D1FAE5" stroke="#D1FAE5" stroke-width="6" stroke-linejoin="round"/>
+  <text x="304" y="172" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="132" font-weight="700" letter-spacing="-4" fill="#FFFFFF">Open<tspan fill="#1DBF73">Sky</tspan></text>
+</svg>
